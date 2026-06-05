@@ -1,0 +1,10 @@
+bin/
+obj/
+*.user
+.vs/
+.idea/
+appsettings.Development.json
+appsettings.Local.json
+.env
+publish/
+weblogs/

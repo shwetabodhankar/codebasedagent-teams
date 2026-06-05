@@ -1,0 +1,43 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "8b3ca731-c544-4c5c-9029-81e2a3515b4a",
+  "developer": {
+    "name": "Aveva Demo",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "name": {
+    "short": "Enterprise Assistant",
+    "full": "Enterprise Assistant (Foundry)"
+  },
+  "description": {
+    "short": "AI assistant backed by Azure AI Foundry.",
+    "full": "An enterprise AI assistant powered by Microsoft Agent Framework and Azure AI Foundry persistent agents."
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "ddc47a1e-4aec-435b-8f19-21139946ba9c",
+      "scopes": [ "personal", "team", "groupchat" ],
+      "supportsFiles": false,
+      "isNotificationOnly": false,
+      "commandLists": [
+        {
+          "scopes": [ "personal", "team", "groupchat" ],
+          "commands": [
+            { "title": "help", "description": "Get help" }
+          ]
+        }
+      ]
+    }
+  ],
+  "permissions": [ "identity", "messageTeamMembers" ],
+  "validDomains": []
+}
